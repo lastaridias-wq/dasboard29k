@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard Akses Eksklusif MUA - Cuantik Pro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg-deep:#1B0F1F;
+    --bg-panel:#251320;
+    --line:#3E2438;
+    --magenta:#FF4D8D;
+    --gold:#FFC857;
+    --text:#F5EDE9;
+    --text-muted:#B8A2AF;
+    --good:#7CE0B8;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    margin:0; padding:24px 16px 60px;
+    background:var(--bg-deep); color:var(--text);
+    font-family:'Plus Jakarta Sans', sans-serif;
+    display:flex; justify-content:center;
+  }
+  .app{width:100%; max-width:440px;}
+  
+  header{text-align:center; margin-bottom:24px;}
+  h1{
+    font-family:'Playfair Display', serif; font-style:italic;
+    color:var(--gold); font-size:2.2rem; margin:0 0 6px;
+  }
+  .tagline{color:var(--text-muted); font-size:0.85rem; line-height:1.4;}
+
+  .card{
+    background:var(--bg-panel); border:1px solid var(--line);
+    border-radius:20px; padding:20px 18px; margin-bottom:16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  }
+  .card h2{
+    font-family:'Playfair Display', serif; font-size:1.15rem; 
+    color:var(--gold); margin:0 0 4px; display:flex; align-items:center; gap:8px;
+  }
+  .card .sub{font-size:0.8rem; color:var(--text-muted); margin:0 0 16px;}
+
+  .link-list{display:flex; flex-direction:column; gap:10px;}
+  .link-btn{
+    display:flex; align-items:center; justify-content:space-between;
+    background:var(--bg-deep); border:1px solid var(--line);
+    padding:14px; border-radius:12px; color:var(--text);
+    text-decoration:none; font-size:0.88rem; font-weight:600;
+    transition:all 0.2s ease;
+  }
+  .link-btn:hover{border-color:var(--magenta); transform:translateY(-1px);}
+  .link-btn span:last-child{color:var(--magenta); font-size:1.1rem;}
+
+  .canva-btn{border-color:#00c4cc33; background:linear-gradient(135deg, #251320, #1f142b);}
+  .canva-btn:hover{border-color:#00c4cc;}
+  .canva-btn span:last-child{color:#00c4cc;}
+
+  .pdf-btn{border-color:#ff4d8d33; background:linear-gradient(135deg, #251320, #2a111d);}
+  .pdf-btn:hover{border-color:#FF4D8D;}
+  .pdf-btn span:last-child{color:#FF4D8D;}
+
+  .footer-note{
+    background:#120914; border:1px dashed var(--line);
+    border-radius:14px; padding:16px; text-align:center;
+    font-size:0.82rem; color:var(--text-muted); line-height:1.5; margin-top:20px;
+  }
+  .footer-note b{color:var(--gold);}
+</style>
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <h1>Dashboard MUA Lte 💄</h1>
+    <p class="tagline"> Akses 2 Senjata Rahasia Bisnis MUA.<br>Buka langsung dari HP kapan pun & di mana pun!</p>
+  </header>
+
+  <!-- SECTION 1: 5 APLIKASI WEB PINTAR -->
+  <div class="card">
+    <h2>⚡ 5 Web Apps Operasional</h2>
+    <p class="sub">Tools interaktif untuk hitung profit, kontrak, hingga chat klien.</p>
+    
+    <div class="link-list">
+      
+      <a href="https://bioqu.id/SPK_MUA" class="link-btn" target="_blank">
+        <span>2. Generator Surat Kontrak (SPK)</span>
+        <span>➔</span>
+      </a>
+      <a href="https://bioqu.id/Generator-script-wa-mua" class="link-btn" target="_blank">
+        <span>3. Script WA Chat & Penagihan DP</span>
+        <span>➔</span>
+      </a>
+     
+    </div>
+  </div>
+
+ 
+
+  
+</div>
+
+</body>
+</html>
