@@ -55,52 +55,139 @@
   .link-btn:hover{border-color:var(--magenta); transform:translateY(-1px);}
   .link-btn span:last-child{color:var(--magenta); font-size:1.1rem;}
 
-  .canva-btn{border-color:#00c4cc33; background:linear-gradient(135deg, #251320, #1f142b);}
-  .canva-btn:hover{border-color:#00c4cc;}
-  .canva-btn span:last-child{color:#00c4cc;}
-
-  .pdf-btn{border-color:#ff4d8d33; background:linear-gradient(135deg, #251320, #2a111d);}
-  .pdf-btn:hover{border-color:#FF4D8D;}
-  .pdf-btn span:last-child{color:#FF4D8D;}
-
-  .footer-note{
-    background:#120914; border:1px dashed var(--line);
-    border-radius:14px; padding:16px; text-align:center;
-    font-size:0.82rem; color:var(--text-muted); line-height:1.5; margin-top:20px;
+  /* FITUR TAMBAHAN AGAR DASHBOARD TERLIHAT MATANG */
+  .guide-box {
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px dashed var(--line);
   }
-  .footer-note b{color:var(--gold);}
+  .guide-title {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+  }
+  .guide-steps {
+    list-style: none;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .guide-steps li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.3;
+  }
+  .guide-steps li::before {
+    content: "•";
+    color: var(--magenta);
+    font-weight: bold;
+  }
+
+  .value-badge {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: rgba(124, 224, 184, 0.05);
+    border: 1px solid rgba(124, 224, 184, 0.2);
+    border-radius: 12px;
+    padding: 10px;
+    margin-top: 12px;
+    font-size: 0.75rem;
+    color: var(--good);
+    font-weight: 600;
+  }
+
+  .upgrade-card {
+    background: linear-gradient(135deg, rgba(37, 19, 32, 0.6), rgba(27, 15, 31, 0.8));
+    border: 1px dashed var(--line);
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+    margin-top: 20px;
+  }
+  .upgrade-card p {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+    margin-bottom: 10px;
+  }
+  .upgrade-card b { color: var(--text); }
+  .upgrade-btn {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px dashed var(--gold);
+    padding-bottom: 2px;
+  }
+
+  footer {
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-top: 25px;
+    opacity: 0.7;
+  }
 </style>
 </head>
 <body>
 
 <div class="app">
   <header>
-    <h1>Dashboard MUA Lte 💄</h1>
-    <p class="tagline"> Akses 2 Senjata Rahasia Bisnis MUA.<br>Buka langsung dari HP kapan pun & di mana pun!</p>
+    <h1>Dashboard MUA Lite 💄</h1>
+    <p class="tagline">Akses 2 Senjata Rahasia Bisnis MUA.<br>Buka langsung dari HP kapan pun & di mana pun!</p>
   </header>
 
-  <!-- SECTION 1: 5 APLIKASI WEB PINTAR -->
+  <!-- SECTION 1: 2 APLIKASI WEB PINTAR -->
   <div class="card">
-    <h2>⚡ 5 Web Apps Operasional</h2>
-    <p class="sub">Tools interaktif untuk hitung profit, kontrak, hingga chat klien.</p>
+    <h2>⚡ 2 Web Apps Operasional</h2>
+    <p class="sub">Tools interaktif untuk kelola kontrak hingga otomatisasi chat klien.</p>
     
     <div class="link-list">
-      
       <a href="https://bioqu.id/SPK_MUA" class="link-btn" target="_blank">
-        <span>2. Generator Surat Kontrak (SPK)</span>
+        <span>1. Generator Surat Kontrak (SPK)</span>
         <span>➔</span>
       </a>
       <a href="https://bioqu.id/Generator-script-wa-mua" class="link-btn" target="_blank">
-        <span>3. Script WA Chat & Penagihan DP</span>
+        <span>2. Script WA Chat & Penagihan DP</span>
         <span>➔</span>
       </a>
-     
+    </div>
+
+    <!-- TEKS TAMBAHAN 1: PANDUAN PRAKTIS -->
+    <div class="guide-box">
+      <div class="guide-title">💡 Cara Praktis Menggunakan:</div>
+      <ul class="guide-steps">
+        <li>Klik tombol aplikasi di atas untuk membuka tools secara instan.</li>
+        <li><b>Tips Hemat Waktu:</b> Simpan/Bookmark halaman ini di browser HP kamu (Chrome/Safari) agar bisa dibuka cepat saat berhadapan dengan klien.</li>
+        <li>Isi form yang tersedia, lalu salin (*copy*) teks hasilnya langsung ke WhatsApp klien.</li>
+      </ul>
+    </div>
+
+    <!-- TEKS TAMBAHAN 2: VALUE BADGE -->
+    <div class="value-badge">
+      <span>✓ Tanpa Instalasi</span>
+      <span>✓ Akses Selamanya</span>
+      <span>✓ Bebas Biaya Bulanan</span>
     </div>
   </div>
 
- 
+  <!-- TEKS TAMBAHAN 3: PENAWARAN UPGRADE HALUS -->
+  <div class="upgrade-card">
+    <p>Butuh Kalkulator Profit (HPP MUA), Checklist Hari-H, atau Template Marketing Canva?</p>
+    <a href="https://mudahcuan.myscalev.com/toolkit-khusus-mua" class="upgrade-btn">Lihat Pilihan Upgrade Paket Full Toolkit →</a>
+  </div>
 
-  
+  <footer>
+    © Cuantik Pro • Toolkit Operasional MUA Starter
+  </footer>
 </div>
 
 </body>
